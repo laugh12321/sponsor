@@ -11664,7 +11664,7 @@
       "type": "User",
       "login": "cc82c17619ef11f08c715254001e7c00",
       "name": "unicorn",
-      "avatarUrl": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png",
+      "avatarUrl": "https://pic1.afdiancdn.com/user/cc82c17619ef11f08c715254001e7c00/avatar/f94176ff8147799979a0a8ec8af52660_w1024_h1024_s393.png",
       "linkUrl": "https://afdian.com/u/cc82c17619ef11f08c715254001e7c00",
       "avatarBuffer": {
         "type": "Buffer",
@@ -12184,7 +12184,7 @@
       "user": {
         "user_id": "cc82c17619ef11f08c715254001e7c00",
         "name": "unicorn",
-        "avatar": "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png",
+        "avatar": "https://pic1.afdiancdn.com/user/cc82c17619ef11f08c715254001e7c00/avatar/f94176ff8147799979a0a8ec8af52660_w1024_h1024_s393.png",
         "user_private_id": "6319f879576f5fbb101c1bc7cb163012e089b84d"
       }
     }
